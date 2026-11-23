@@ -18,7 +18,7 @@
     <img src="https://img.shields.io/badge/Display-SSD1306%20OLED-111827?style=flat-square" alt="SSD1306 OLED">
     <img src="https://img.shields.io/badge/Dashboard-Python%20%2B%20Tkinter-3776AB?logo=python&style=flat-square" alt="Python + Tkinter">
     <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?logo=windows&style=flat-square" alt="Windows">
-    <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT Lisansı">
+    <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="GPL-3.0-only">
   </p>
   <p align="center">
     <img src="https://hits.sh/github.com/hfatih/arduino-sensor-istasyonu.svg?style=flat-square&label=g%C3%B6r%C3%BCnt%C3%BClenme&color=e7a0b9" alt="Views">
@@ -204,4 +204,6 @@ Ayrıştırma ve komut oluşturma mantığını sınar. Donanım ve ek paket ger
 
 ## Lisans
 
-[MIT](LICENSE)
+[GNU GPL v3.0](LICENSE)
+
+Bu sürümde bize ait kod ve özgün içerik [GNU GPL v3.0](LICENSE) (GPL-3.0-only) altında yayımlanır. Üçüncü taraf kod, yazı tipleri, görseller, veriler ve marka öğeleri kendi lisans ve atıflarına tabidir. [Önceki lisans ve telif bildirimi](licenses/previous-license.txt).

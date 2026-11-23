@@ -18,7 +18,7 @@
     <img src="https://img.shields.io/badge/Display-SSD1306%20OLED-111827?style=flat-square" alt="SSD1306 OLED">
     <img src="https://img.shields.io/badge/Dashboard-Python%20%2B%20Tkinter-3776AB?logo=python&style=flat-square" alt="Python + Tkinter">
     <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?logo=windows&style=flat-square" alt="Windows">
-    <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License MIT">
+    <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="GPL-3.0-only">
   </p>
   <p align="center">
     <img src="https://hits.sh/github.com/hfatih/arduino-sensor-istasyonu.svg?style=flat-square&label=views&color=e7a0b9" alt="Views">
@@ -204,4 +204,6 @@ For a 1.3" SH1106 display, change the display class as described in the comment 
 
 ## License
 
-[MIT](LICENSE)
+[GNU GPL v3.0](LICENSE)
+
+Project-owned code and original material in this revision are licensed under [GNU GPL v3.0](LICENSE) (GPL-3.0-only). Third-party code, fonts, imagery, data, and brand assets retain their own terms and attributions. [Previous license and copyright notice](licenses/previous-license.txt).
