@@ -1,0 +1,39 @@
+name: PR tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Firmware compilation and panel syntax
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Python panel syntax
+        run: |
+          python -m py_compile sensor_panel.py
+      - uses: arduino/setup-arduino-cli@5047b2b7ae5084109726aeb5a7ff627a2019cf1d # v2.1.0
+      - name: Compile Arduino Uno firmware
+        run: |
+          arduino-cli core update-index
+          arduino-cli core install arduino:avr
+          arduino-cli lib install "Adafruit BME280 Library@2.2.4" "Adafruit BMP280 Library@2.6.8" U8g2
+          arduino-cli compile --fqbn arduino:avr:uno sensor_istasyonu
+
+# Coverage gap: Firmware compilation and Python syntax; no hardware/unit suite.
